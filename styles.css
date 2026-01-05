@@ -1,0 +1,52 @@
+input:first-of-type {
+    border: 2px solid blue;
+}
+input, select, textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+input:focus,
+textarea:focus {
+    border-color: #0066ff;
+}
+input:invalid,
+select:invalid,
+textarea:invalid {
+    border-color: red;
+}
+input:valid,
+select:valid,
+textarea:valid {
+    border-color: green;
+}
+.radio-group {
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+.radio-group input[type="radio"]:checked {
+    border: 2px solid #0066ff;
+    background-color: #e6f0ff;
+    box-shadow: 0 0 5px #0066ff;
+}
+.radio-group input[type="radio"]:checked + label,
+.radio-group label:has(input[type="radio"]:checked) {
+    color: #0066ff;
+    font-weight: bold;
+}
+button[type="submit"] {
+    padding: 12px 20px;
+    background-color: #444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0066ff;
+}
